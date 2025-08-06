@@ -1,0 +1,57 @@
+body {
+  margin: 0;
+  /* background-color: #1c2a37; */
+  background-color: #0e0e1a;
+  font-family: 'Orbitron', sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 90vh;
+  color: #b6b6b6;
+}
+
+.mainContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.landingImage {
+  width: 30dvw;
+  height: auto;
+}
+
+.clockbgd {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 210px;
+    height: 140px;
+    background-color: #151527;
+    gap: 10px;
+}
+
+.clock {
+    width: 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.clockSeperator {
+    font-size: 60px;
+    margin-bottom: 25px;
+}
+
+.clockNumber {
+  font-size: 60px;
+  font-weight: bold;
+}
+
+.clockText {
+    font-weight: lighter;
+    color: #7f7f7f;
+}
